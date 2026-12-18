@@ -98,7 +98,7 @@ New here? [docs/TRY-IT-YOURSELF.md](docs/TRY-IT-YOURSELF.md) walks you through t
 - Registering, cancelling and team changes all end when registration closes. Once people have joined, an event can't switch between solo and team, change its team settings, or lower its limit below the seats taken.
 - Rules that need no database live in `src/lib/registrations.ts`. The event page uses them to explain a disabled button and the service uses them to refuse the request.
 
-## Tickets and check-in
+## Tickets and check-in:
 
 - Each confirmed person gets their own ticket code, like `K7QM-3XRT-9PWA-HC2D`: 10 random characters and a 6-character signature made with `AUTH_SECRET` (`src/lib/tickets.ts`). It isn't a database id, and the same code works in the QR or typed by hand. Cancelling kills the code; registering again issues a new one.
 - `/manage/check-in/<event>` reads QR codes with the phone camera (`jsqr` on camera frames) and shows name, photo, roll number, team and a live counter. Browsers only offer the camera on https or localhost, so phones need the deployed site; if the camera fails, search by name, roll number, team or ticket code works the same.
