@@ -1,4 +1,4 @@
-# Events Management System 
+# Events Management System:
 
 College event management: students find events, register solo or as a team, and check in with a QR ticket; coordinators run their events; admins manage everything and see reports.
 
@@ -25,7 +25,7 @@ All names in these pictures are made up by the demo seed.
 | Tests          | Vitest (unit, integration); Playwright with axe (end-to-end)      |
 | CI and hosting | GitHub Actions; Vercel                                            |
 
-## Run it locally
+## Run it locally:
 
 You need Node.js 24 and Docker Desktop. A fresh clone takes three commands:
 
